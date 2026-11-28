@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Якименко Даніл">
+  <meta name="description" content="Лабораторна робота №1. Основи HTML">
+  <title>Лабораторна робота №1 – Якименко Даніл</title>
+</head>
+<body>
+  <!-- Шапка сторінки -->
+  <table>
+    <tr>
+      <td colspan="2">
+        <h1>Сторінка студента ХНУРЕ</h1>
+        <p>Лабораторна робота №1 з дисципліни &laquo;Веб-розробка&raquo;</p>
+        <hr>
+      </td>
+    </tr>
+    <tr>
+      <!-- Ліва колонка: меню -->
+      <td valign="top">
+        <h2>Меню</h2>
+        <ul>
+          <li><a href="#about">Про мене</a></li>
+          <li><a href="#math">Математика</a></li>
+          <li><a href="#disciplines">Дисципліни</a></li>
+          <li><a href="#elements">Таблиця елементів</a></li>
+          <li><a href="#pc">Конфігурація ПК</a></li>
+        </ul>
+        <h2>Корисні посилання</h2>
+        <p>
+          <img src="map.png" alt="Карта посилань: університет, кафедра, розклад" width="300" height="80" usemap="#links">
+          <map name="links">
+            <area shape="rect" coords="0,0,100,80" href="https://nure.ua/" alt="Сайт університету" target="_blank">
+            <area shape="rect" coords="100,0,200,80" href="https://nure.ua/department/kafedra-elektronnih-obchislyuvalnih-mashin-eom" alt="Сайт кафедри ЕОМ" target="_blank">
+            <area shape="rect" coords="200,0,300,80" href="https://cist.nure.ua/" alt="Розклад занять" target="_blank">
+          </map>
+        </p>
+      </td>
+      <!-- Права колонка: основний вміст -->
+      <td valign="top">
+        <h2 id="about">Про мене</h2>
+        <p>Мене звати <b>Даніл Якименко</b>, я студент групи <i>КІУКІу-25-1</i>
+          факультету комп&rsquo;ютерної інженерії та інформаційних технологій.
+          Цікавлюся <span>веб-розробкою</span> та <span>мікроконтролерами</span>.</p>
+
+        <h2 id="math">Математика</h2>
+        <p>Загальна кількість перестановок з <i>n</i><br>
+          елементів дорівнює <b>добутку всіх<br>
+          цілих чисел</b> від <i>1</i> до <i>n</i>:<br>
+          P<sub><b>n</b></sub> = 1&bull;2&bull;3&bull;&hellip;&bull;(n-2)&bull;(n-1)&bull;n.</p>
+
+        <h2 id="disciplines">Дисципліни 3 курсу</h2>
+        <dl>
+          <dt>Комп&rsquo;ютерні мережі</dt>
+          <dd>Вивчає принципи побудови мереж, стек протоколів TCP/IP та налаштування мережевого обладнання.</dd>
+          <dt>Системне програмування</dt>
+          <dd>Програмування на рівні операційної системи: процеси, потоки, пам&rsquo;ять, файлова система.</dd>
+          <dt>Проєктування цифрових пристроїв</dt>
+          <dd>Розробка цифрових схем на ПЛІС з використанням мов опису апаратури.</dd>
+          <dt>Веб-розробка</dt>
+          <dd>Основи веб-розробки: HTML, CSS, JavaScript, PHP.</dd>
+        </dl>
+
+        <h2 id="elements">Фрагмент періодичної таблиці</h2>
+        <table border="1">
+          <caption>Перші елементи таблиці Менделєєва</caption>
+          <tr>
+            <th>№</th>
+            <th>Символ</th>
+            <th>Назва</th>
+            <th>Атомна маса</th>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td><b>H</b></td>
+            <td>Водень</td>
+            <td>1,008</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td><b>He</b></td>
+            <td>Гелій</td>
+            <td>4,003</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td><b>Li</b></td>
+            <td>Літій</td>
+            <td>6,94</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td><b>Be</b></td>
+            <td>Берилій</td>
+            <td>9,012</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td><b>B</b></td>
+            <td>Бор</td>
+            <td>10,81</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td><b>C</b></td>
+            <td>Вуглець</td>
+            <td>12,011</td>
+          </tr>
+        </table>
+
+        <h2 id="pc">Конфігурація персонального комп&rsquo;ютера</h2>
+        <form action="#" method="post">
+          <p><label for="cpu">Процесор:</label>
+            <select id="cpu" name="cpu">
+              <option>Intel Core i5</option>
+              <option>Intel Core i7</option>
+              <option>AMD Ryzen 5</option>
+              <option>AMD Ryzen 7</option>
+            </select></p>
+          <p><label for="ram">Оперативна пам&rsquo;ять, ГБ:</label>
+            <input type="number" id="ram" name="ram" min="4" max="128" step="4" value="16"></p>
+          <p><label for="gpu">Відеокарта:</label>
+            <input type="text" id="gpu" name="gpu"></p>
+          <p>Накопичувач:
+            <input type="radio" id="ssd" name="disk" value="ssd"><label for="ssd">SSD</label>
+            <input type="radio" id="hdd" name="disk" value="hdd"><label for="hdd">HDD</label></p>
+          <p><label for="size">Об&rsquo;єм накопичувача, ГБ:</label>
+            <input type="number" id="size" name="size" min="128" value="512"></p>
+          <p><input type="checkbox" id="wifi" name="wifi"><label for="wifi">Wi-Fi модуль</label></p>
+          <p><label for="note">Примітка:</label><br>
+            <textarea id="note" name="note" rows="3" cols="30"></textarea></p>
+          <p><input type="submit" value="Зберегти"> <input type="reset" value="Очистити"></p>
+        </form>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2">
+        <hr>
+        <p>&copy; 2026 Якименко Даніл. Пошта: <a href="mailto:student@nure.ua">student@nure.ua</a></p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
